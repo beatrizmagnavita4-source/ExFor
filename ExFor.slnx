@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="Ex100f/Ex100f.csproj" />
+  <Project Path="Ex101f/Ex101f.csproj" />
+  <Project Path="Ex102f/Ex102f.csproj" />
+  <Project Path="Ex103f/Ex103f.csproj" />
+  <Project Path="Ex104f/Ex104f.csproj" />
+  <Project Path="Ex105f/Ex105f.csproj" />
+  <Project Path="Ex89/Ex89.csproj" />
+  <Project Path="Ex90/Ex90.csproj" />
+  <Project Path="Ex91/Ex91.csproj" />
+  <Project Path="Ex92/Ex92.csproj" />
+  <Project Path="Ex93/Ex93.csproj" />
+  <Project Path="Ex94 D/Ex94 D.csproj" />
+  <Project Path="Ex94/Ex94 A.csproj" />
+  <Project Path="Ex95/Ex 94 B.csproj" />
+  <Project Path="Ex95f/Ex95f.csproj" />
+  <Project Path="Ex96/Ex94 C.csproj" />
+  <Project Path="Ex96f/Ex96f.csproj" />
+  <Project Path="Ex97f/Ex97f.csproj" />
+  <Project Path="Ex98f/Ex98f.csproj" />
+  <Project Path="Ex99f/Ex99f.csproj" />
+  <Project Path="ExFor/ExFor.csproj" />
+</Solution>
